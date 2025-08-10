@@ -1,0 +1,3 @@
+# requirements.txt
+# (Standard library only, but pin matplotlib if you choose to visualize later)
+# matplotlib==3.*
